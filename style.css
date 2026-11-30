@@ -367,3 +367,6 @@ h1, .title { height: auto; min-height: 3.5rem; text-align: center; }
     .container { padding-left: 0.5rem; padding-right: 0.5rem; }
     h1, .title { font-size: clamp(20px, 8vw, 40px); }
 }
+@media (max-width: 1064px) {
+    .container { overflow-x: clip; }
+}
