@@ -8,7 +8,9 @@
 <head>
     <link rel="stylesheet" href="../style.css">
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Login</title>
+    <link rel="manifest" href="/manifest.json">
     <link rel="icon" href="../icons/logo.png" type="image/gif" sizes="16x16">
 </head>
 <body>
