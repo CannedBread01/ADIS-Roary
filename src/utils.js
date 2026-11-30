@@ -18,3 +18,11 @@ function switchTheme(){
     const next = currentTheme === 'dark' ? 'light' : 'dark';
     setTheme(next);
 }
+// Register the service worker (utils.js is included in every view)
+window.addEventListener('load', () => {
+    if ('serviceWorker' in navigator) { // Check if service workers are supported
+        navigator.serviceWorker.register('/worker.js')
+            .then(registration => console.log('Service Worker registered'))
+            .catch(error => console.log('Service Worker registration failed:', error));
+    }
+});

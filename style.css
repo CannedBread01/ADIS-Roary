@@ -352,3 +352,21 @@ a:hover{
 	padding: 0;
 	height: 100%;
 }
+
+/*no horizontal overflow for mobile*/
+p, span, h1, .title { overflow-wrap: anywhere; }
+.container, .main-content, .message-container, .panel > div, .centered,
+.centered .flex-container, form, .input-wrapper, textarea, input { min-width: 0; }
+header, footer { flex-wrap: wrap; }
+h1, .title { height: auto; min-height: 3.5rem; text-align: center; }
+.centered { max-width: 100%; }
+.empty-form { width: auto; background: none; }
+
+@media (max-width: 600px) {
+    body > .vertical { display: none; }
+    .container { padding-left: 0.5rem; padding-right: 0.5rem; }
+    h1, .title { font-size: clamp(20px, 8vw, 40px); }
+}
+@media (max-width: 1064px) {
+    .container { overflow-x: clip; }
+}
