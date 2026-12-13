@@ -50,6 +50,9 @@ switch($request){
     case ['path' => '/logoutUser', 'method' => 'POST']:
         require __DIR__ . '/Controllers/AuthenticationController.php';
         AuthenticationController::logoutUser();
+    case ['path' => '/deleteUser', 'method' => 'POST']:
+        require __DIR__ . '/Controllers/AuthenticationController.php';
+        AuthenticationController::deleteUser();
         break;
     case ['path' => '/postRoar', 'method' => 'POST']:
         require __DIR__ . '/Controllers/RoarController.php';
@@ -59,6 +62,10 @@ switch($request){
         require __DIR__ . '/Controllers/RoarController.php';
         RoarController::getAllRoars();
         break;
+    case ['path' => '/deleteRoars', 'method' => 'POST']:
+            require __DIR__ . '/Controllers/RoarController.php';
+            RoarController::deleteAllUserRoars();
+            break;
     default:
         require __DIR__ . '/Controllers/GeneralController.php';
         GeneralController::display404Page();

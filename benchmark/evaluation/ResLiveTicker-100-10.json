@@ -1,0 +1,229 @@
+{
+    "setup_data": [
+        "BenchmarkBot1",
+        "BenchmarkBot2",
+        "BenchmarkBot3",
+        "BenchmarkBot4",
+        "BenchmarkBot5",
+        "BenchmarkBot6",
+        "BenchmarkBot7",
+        "BenchmarkBot8",
+        "BenchmarkBot9",
+        "BenchmarkBot10",
+        "BenchmarkBot11",
+        "BenchmarkBot12",
+        "BenchmarkBot13",
+        "BenchmarkBot14",
+        "BenchmarkBot15",
+        "BenchmarkBot16",
+        "BenchmarkBot17",
+        "BenchmarkBot18",
+        "BenchmarkBot19",
+        "BenchmarkBot20",
+        "BenchmarkBot21",
+        "BenchmarkBot22",
+        "BenchmarkBot23",
+        "BenchmarkBot24",
+        "BenchmarkBot25",
+        "BenchmarkBot26",
+        "BenchmarkBot27",
+        "BenchmarkBot28",
+        "BenchmarkBot29",
+        "BenchmarkBot30",
+        "BenchmarkBot31",
+        "BenchmarkBot32",
+        "BenchmarkBot33",
+        "BenchmarkBot34",
+        "BenchmarkBot35",
+        "BenchmarkBot36",
+        "BenchmarkBot37",
+        "BenchmarkBot38",
+        "BenchmarkBot39",
+        "BenchmarkBot40",
+        "BenchmarkBot41",
+        "BenchmarkBot42",
+        "BenchmarkBot43",
+        "BenchmarkBot44",
+        "BenchmarkBot45",
+        "BenchmarkBot46",
+        "BenchmarkBot47",
+        "BenchmarkBot48",
+        "BenchmarkBot49",
+        "BenchmarkBot50",
+        "BenchmarkBot51",
+        "BenchmarkBot52",
+        "BenchmarkBot53",
+        "BenchmarkBot54",
+        "BenchmarkBot55",
+        "BenchmarkBot56",
+        "BenchmarkBot57",
+        "BenchmarkBot58",
+        "BenchmarkBot59",
+        "BenchmarkBot60",
+        "BenchmarkBot61",
+        "BenchmarkBot62",
+        "BenchmarkBot63",
+        "BenchmarkBot64",
+        "BenchmarkBot65",
+        "BenchmarkBot66",
+        "BenchmarkBot67",
+        "BenchmarkBot68",
+        "BenchmarkBot69",
+        "BenchmarkBot70",
+        "BenchmarkBot71",
+        "BenchmarkBot72",
+        "BenchmarkBot73",
+        "BenchmarkBot74",
+        "BenchmarkBot75",
+        "BenchmarkBot76",
+        "BenchmarkBot77",
+        "BenchmarkBot78",
+        "BenchmarkBot79",
+        "BenchmarkBot80",
+        "BenchmarkBot81",
+        "BenchmarkBot82",
+        "BenchmarkBot83",
+        "BenchmarkBot84",
+        "BenchmarkBot85",
+        "BenchmarkBot86",
+        "BenchmarkBot87",
+        "BenchmarkBot88",
+        "BenchmarkBot89",
+        "BenchmarkBot90",
+        "BenchmarkBot91",
+        "BenchmarkBot92",
+        "BenchmarkBot93",
+        "BenchmarkBot94",
+        "BenchmarkBot95",
+        "BenchmarkBot96",
+        "BenchmarkBot97",
+        "BenchmarkBot98",
+        "BenchmarkBot99",
+        "BenchmarkBot100"
+    ],
+    "root_group": {
+        "checks": {
+            "POST request returns 200 OK": {
+                "name": "POST request returns 200 OK",
+                "path": "::POST request returns 200 OK",
+                "id": "8a1e7309c421ce0f9fad8279314e5dbd",
+                "passes": 1000,
+                "fails": 0
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {}
+    },
+    "metrics": {
+        "http_req_connecting": {
+            "p(95)": 61.879511,
+            "avg": 5.934559392857144,
+            "min": 0,
+            "med": 0,
+            "max": 127.276751,
+            "p(90)": 0
+        },
+        "http_req_tls_handshaking": {
+            "min": 0,
+            "med": 0,
+            "max": 1361.905531,
+            "p(90)": 0,
+            "p(95)": 185.26856294999993,
+            "avg": 35.98349956785712
+        },
+        "iterations": {
+            "rate": 1.7301997749917928,
+            "count": 100
+        },
+        "http_req_blocked": {
+            "avg": 42.19483481571426,
+            "min": 0.0002,
+            "med": 0.00027,
+            "max": 1432.685118,
+            "p(90)": 0.00039,
+            "p(95)": 260.70331595000005
+        },
+        "vus": {
+            "min": 0,
+            "max": 100,
+            "value": 0
+        },
+        "vus_max": {
+            "max": 100,
+            "value": 100,
+            "min": 100
+        },
+        "http_req_receiving": {
+            "avg": 189.6469316257143,
+            "min": 0.01298,
+            "med": 0.09224450000000001,
+            "max": 3222.600022,
+            "p(90)": 917.7862383000006,
+            "p(95)": 1398.4439707
+        },
+        "http_reqs": {
+            "count": 1400,
+            "rate": 24.2227968498851
+        },
+        "http_req_failed": {
+            "fails": 1400,
+            "passes": 0,
+            "value": 0
+        },
+        "http_req_duration": {
+            "avg": 1239.5800264935724,
+            "min": 43.91443,
+            "med": 915.6368895,
+            "max": 5012.928869,
+            "p(90)": 2951.5816686000003,
+            "p(95)": 3312.30048875
+        },
+        "http_req_waiting": {
+            "max": 3957.716168,
+            "p(90)": 2469.7990961,
+            "p(95)": 3017.000112899998,
+            "avg": 1049.8930018414285,
+            "min": 43.205515,
+            "med": 729.4113675
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 3312.30048875,
+            "avg": 1239.5800264935724,
+            "min": 43.91443,
+            "med": 915.6368895,
+            "max": 5012.928869,
+            "p(90)": 2951.5816686000003
+        },
+        "http_req_sending": {
+            "avg": 0.04009302642857149,
+            "min": 0.01833,
+            "med": 0.03594,
+            "max": 0.109719,
+            "p(90)": 0.06258100000000001,
+            "p(95)": 0.0703325
+        },
+        "data_sent": {
+            "count": 429274,
+            "rate": 7427.297782098269
+        },
+        "data_received": {
+            "count": 15113540,
+            "rate": 261494.4350732946
+        },
+        "checks": {
+            "passes": 1000,
+            "fails": 0,
+            "value": 1
+        },
+        "iteration_duration": {
+            "min": 6683.008819,
+            "med": 19267.8749455,
+            "max": 23148.907454,
+            "p(90)": 22218.7870127,
+            "p(95)": 22879.767980700002,
+            "avg": 17599.64579342
+        }
+    }
+}

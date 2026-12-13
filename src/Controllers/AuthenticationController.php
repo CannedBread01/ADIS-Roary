@@ -102,6 +102,38 @@ class AuthenticationController {
         exit;
     }
 
+    public static function deleteUser(){
+        $username = $_SESSION['username'] ?? null;
+        if(!isset($username)){
+            http_response_code(401);
+            echo json_encode(['success' => false, 'error' => '://NOT-LOGGED-IN']);
+            exit;
+        }
+
+        try{
+            User::deleteUser($username);
+            // successful deletion
+            session_regenerate_id(true);
+            $_SESSION = [];
+            session_destroy();
+            http_response_code(200);
+            echo json_encode(['success' => true, 'redirect' => '/']);
+        }
+        catch(Exception $e){
+            // Handle the exception
+            switch($e->getCode()){
+                case 7:
+                    http_response_code(401);
+                    echo json_encode(['success' => false, 'error' => '://USER-NOT-FOUND']);
+                    exit;
+                default:
+                    http_response_code(500);
+                    echo json_encode(['success' => false, 'error' => '://INTERNAL-SERVER-ERROR']);
+                    exit;
+            }
+        }
+    }
+
     public static function displayLoginPage(){
         require __DIR__ . '/../Views/login.php';
     }

@@ -28,8 +28,19 @@ class RoarController {
         }
     }
 
+    public static function deleteAllUserRoars(){
+            $username = $_SESSION['username'] ?? null;
+            if(!isset($username)){
+                http_response_code(401);
+                echo json_encode(['success' => false, 'error' => '://NOT-LOGGED-IN']);
+                exit;
+            }
+
+    }
+
     public static function getAllRoars(){
-        return Roar::getAllRoars();
+        header('Content-Type: application/json; charset=utf-8');
+        echo json_encode(['roars' => Roar::getAllRoars()]);
     }
 }
 ?>

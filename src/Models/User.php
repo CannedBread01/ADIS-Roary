@@ -62,6 +62,20 @@ class User {
             throw new Exception("Error logging in user: " . $e->getMessage(), 0);
         }
     }
+    public static function deleteUser($username) {
+            // check if username exists
+            if(!User::isUsernameTaken($username)) throw new Exception("User does not exist", 7);
+
+            // delete user entry in database
+            try{
+                $stmt = self::$pdo->prepare("DELETE FROM userProfiles WHERE username = :username");
+                    $stmt->execute([':username' => $username]);
+            }
+            catch (PDOException $e) {
+                error_log("Error deleting user: " . $e->getMessage());
+                throw new Exception("Error deleting user: " . $e->getMessage(), 0);
+            }
+        }
 
 }
 ?>

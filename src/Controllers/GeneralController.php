@@ -4,6 +4,12 @@ require_once __DIR__ . '/../Models/Roar.php';
 class GeneralController{
 
     public static function displayHomepage(){
+        // check if user is logged in
+        if (!isset($_SESSION['username'])) {
+                header('Location: /login.php');
+                exit;
+            }
+        // handle home page
         $posts = Roar::getAllRoars();
         require __DIR__ . '/../Views/homepage.php';
     }

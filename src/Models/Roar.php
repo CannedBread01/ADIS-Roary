@@ -59,5 +59,38 @@ class Roar{
 
         return $roars;
     }
+
+    public static function deleteAllUserRoars($username){
+        if (self::$pdo == null) {
+            error_log('Database connection is null');
+            throw new Exception("Database connection is null", 0);
+        }
+
+        try {
+            self::$pdo->beginTransaction();
+
+            $stmt = self::$pdo->prepare("SELECT user_id FROM userProfiles WHERE username = :username");
+            $stmt->execute([':username' => $username]);
+            $userId = $stmt->fetchColumn();
+
+            if ($userId === false) {
+                self::$pdo->rollBack();
+                http_response_code(401);
+                echo json_encode(['success' => false, 'error' => '::UNKNOWN-USER::']);
+                exit;
+            }
+
+            $stmt = self::$pdo->prepare("DELETE FROM roars WHERE roar_id IN (SELECT roar_id FROM posted WHERE user_id = :user_id)");
+            $stmt->execute([':user_id' => $userId]);
+            self::$pdo->commit();
+
+        } catch (PDOException $e) {
+            if (self::$pdo->inTransaction()) {
+                self::$pdo->rollBack();
+            }
+            error_log('Deleting roars failed: ' . $e->getMessage());
+            throw new Exception("Deleting roars failed: " . $e->getMessage(), 0);
+        }
+    }
 }
 ?>

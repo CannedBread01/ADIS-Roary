@@ -1,0 +1,149 @@
+{
+    "metrics": {
+        "checks": {
+            "passes": 200,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_blocked": {
+            "max": 171.125105,
+            "p(90)": 0.00039099999999999996,
+            "p(95)": 143.04510980000003,
+            "avg": 11.209631874999967,
+            "min": 0.00018,
+            "med": 0.00026
+        },
+        "iterations": {
+            "count": 20,
+            "rate": 1.9401565698358412
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 20
+        },
+        "http_req_receiving": {
+            "p(95)": 289.5369334000002,
+            "avg": 37.31891577857144,
+            "min": 0.01486,
+            "med": 0.6800015,
+            "max": 1290.727126,
+            "p(90)": 19.30174309999999
+        },
+        "http_req_duration": {
+            "avg": 207.27173410357142,
+            "min": 44.37945,
+            "med": 136.733612,
+            "max": 1379.734392,
+            "p(90)": 393.17616339999995,
+            "p(95)": 581.25539575
+        },
+        "http_req_duration{expected_response:true}": {
+            "min": 44.37945,
+            "med": 136.733612,
+            "max": 1379.734392,
+            "p(90)": 393.17616339999995,
+            "p(95)": 581.25539575,
+            "avg": 207.27173410357142
+        },
+        "vus_max": {
+            "value": 20,
+            "min": 20,
+            "max": 20
+        },
+        "http_reqs": {
+            "count": 280,
+            "rate": 27.162191977701774
+        },
+        "http_req_tls_handshaking": {
+            "med": 0,
+            "max": 118.690427,
+            "p(90)": 0,
+            "p(95)": 104.61495565000001,
+            "avg": 7.9621217,
+            "min": 0
+        },
+        "http_req_waiting": {
+            "avg": 169.90826078571425,
+            "min": 43.672229,
+            "med": 123.505714,
+            "max": 752.330019,
+            "p(90)": 358.696719,
+            "p(95)": 391.6915442
+        },
+        "data_received": {
+            "count": 831898,
+            "rate": 80700.61850666483
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 280,
+            "value": 0
+        },
+        "iteration_duration": {
+            "avg": 2702.5861401499997,
+            "min": 2169.591818,
+            "med": 2763.0329115,
+            "max": 3160.235862,
+            "p(90)": 2934.0523663,
+            "p(95)": 3003.8324115500004
+        },
+        "http_req_connecting": {
+            "min": 0,
+            "med": 0,
+            "max": 52.646356,
+            "p(90)": 0,
+            "p(95)": 37.17369480000001,
+            "avg": 3.231072271428571
+        },
+        "data_sent": {
+            "count": 83035,
+            "rate": 8055.045038815953
+        },
+        "http_req_sending": {
+            "max": 0.099319,
+            "p(90)": 0.062039,
+            "p(95)": 0.0686535,
+            "avg": 0.04455753928571429,
+            "min": 0.01962,
+            "med": 0.042439000000000004
+        }
+    },
+    "setup_data": [
+        "BenchmarkBot1",
+        "BenchmarkBot2",
+        "BenchmarkBot3",
+        "BenchmarkBot4",
+        "BenchmarkBot5",
+        "BenchmarkBot6",
+        "BenchmarkBot7",
+        "BenchmarkBot8",
+        "BenchmarkBot9",
+        "BenchmarkBot10",
+        "BenchmarkBot11",
+        "BenchmarkBot12",
+        "BenchmarkBot13",
+        "BenchmarkBot14",
+        "BenchmarkBot15",
+        "BenchmarkBot16",
+        "BenchmarkBot17",
+        "BenchmarkBot18",
+        "BenchmarkBot19",
+        "BenchmarkBot20"
+    ],
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "POST request returns 200 OK": {
+                "name": "POST request returns 200 OK",
+                "path": "::POST request returns 200 OK",
+                "id": "8a1e7309c421ce0f9fad8279314e5dbd",
+                "passes": 200,
+                "fails": 0
+            }
+        }
+    }
+}
