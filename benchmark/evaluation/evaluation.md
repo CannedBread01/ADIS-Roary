@@ -102,4 +102,4 @@ Only the runs with 100+ VUs are directly comparable, the previous DoomScroll run
 
 **Backend:**
 - The REST API performs better than before. The Response times were lower (e.g. 300 VUs DoomScroll avg 2128->1079ms and LiveTicker avg 8230->4349 ms) 
-- Removing server-side rendering takes the HTML creation off the server, which is probably the main reason for the  improved times.
+- The server no longer renders HTML and only returns JSON, which likely contributes to the improved response times.
