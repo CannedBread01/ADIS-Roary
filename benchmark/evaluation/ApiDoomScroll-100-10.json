@@ -1,0 +1,236 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "GET /api/posts returns 200": {
+                "name": "GET /api/posts returns 200",
+                "path": "::GET /api/posts returns 200",
+                "id": "d9c7cb7647a21140823f898d763a4b5e",
+                "passes": 959,
+                "fails": 0
+            },
+            "POST /api/posts returns 201": {
+                "fails": 0,
+                "name": "POST /api/posts returns 201",
+                "path": "::POST /api/posts returns 201",
+                "id": "3a395981585ad6456a9fec8dae258abc",
+                "passes": 41
+            }
+        }
+    },
+    "metrics": {
+        "data_sent": {
+            "count": 329594,
+            "rate": 7939.239833671921
+        },
+        "http_req_duration": {
+            "min": 39.5482,
+            "med": 189.0941,
+            "max": 1487.775,
+            "p(90)": 723.5613400000002,
+            "p(95)": 1115.8945099999999,
+            "avg": 288.6181437142856
+        },
+        "vus_max": {
+            "value": 100,
+            "min": 100,
+            "max": 100
+        },
+        "http_reqs": {
+            "count": 1400,
+            "rate": 33.72311318513289
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 1400,
+            "value": 0
+        },
+        "iterations": {
+            "count": 100,
+            "rate": 2.4087937989380634
+        },
+        "http_req_blocked": {
+            "p(90)": 0,
+            "p(95)": 267.762345,
+            "avg": 25.78218814285713,
+            "min": 0,
+            "med": 0,
+            "max": 831.892
+        },
+        "http_req_sending": {
+            "p(95)": 0.7583199999999999,
+            "avg": 0.2811477857142859,
+            "min": 0,
+            "med": 0,
+            "max": 9.4207,
+            "p(90)": 0.6492300000000001
+        },
+        "http_req_receiving": {
+            "avg": 17.313583999999995,
+            "min": 0,
+            "med": 0.57605,
+            "max": 839.3134,
+            "p(90)": 46.288400000000145,
+            "p(95)": 98.18125999999991
+        },
+        "http_req_tls_handshaking": {
+            "avg": 19.917722285714284,
+            "min": 0,
+            "med": 0,
+            "max": 695.7099,
+            "p(90)": 0,
+            "p(95)": 193.36230999999998
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 1115.8945099999999,
+            "avg": 288.6181437142856,
+            "min": 39.5482,
+            "med": 189.0941,
+            "max": 1487.775,
+            "p(90)": 723.5613400000002
+        },
+        "http_req_waiting": {
+            "avg": 271.0234119285713,
+            "min": 27.8357,
+            "med": 179.57375000000002,
+            "max": 1487.775,
+            "p(90)": 637.7482,
+            "p(95)": 1110.394675
+        },
+        "checks": {
+            "passes": 1000,
+            "fails": 0,
+            "value": 1
+        },
+        "iteration_duration": {
+            "p(95)": 4516.6884,
+            "avg": 4040.4443219999985,
+            "min": 3624.2052,
+            "med": 4067.2619999999997,
+            "max": 4627.8629,
+            "p(90)": 4440.82835
+        },
+        "data_received": {
+            "count": 6357616,
+            "rate": 153141.85996829416
+        },
+        "http_req_connecting": {
+            "max": 145.4684,
+            "p(90)": 0,
+            "p(95)": 37.3327,
+            "avg": 5.651372428571429,
+            "min": 0,
+            "med": 0
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 100
+        }
+    },
+    "setup_data": [
+        "BenchmarkBot1",
+        "BenchmarkBot2",
+        "BenchmarkBot3",
+        "BenchmarkBot4",
+        "BenchmarkBot5",
+        "BenchmarkBot6",
+        "BenchmarkBot7",
+        "BenchmarkBot8",
+        "BenchmarkBot9",
+        "BenchmarkBot10",
+        "BenchmarkBot11",
+        "BenchmarkBot12",
+        "BenchmarkBot13",
+        "BenchmarkBot14",
+        "BenchmarkBot15",
+        "BenchmarkBot16",
+        "BenchmarkBot17",
+        "BenchmarkBot18",
+        "BenchmarkBot19",
+        "BenchmarkBot20",
+        "BenchmarkBot21",
+        "BenchmarkBot22",
+        "BenchmarkBot23",
+        "BenchmarkBot24",
+        "BenchmarkBot25",
+        "BenchmarkBot26",
+        "BenchmarkBot27",
+        "BenchmarkBot28",
+        "BenchmarkBot29",
+        "BenchmarkBot30",
+        "BenchmarkBot31",
+        "BenchmarkBot32",
+        "BenchmarkBot33",
+        "BenchmarkBot34",
+        "BenchmarkBot35",
+        "BenchmarkBot36",
+        "BenchmarkBot37",
+        "BenchmarkBot38",
+        "BenchmarkBot39",
+        "BenchmarkBot40",
+        "BenchmarkBot41",
+        "BenchmarkBot42",
+        "BenchmarkBot43",
+        "BenchmarkBot44",
+        "BenchmarkBot45",
+        "BenchmarkBot46",
+        "BenchmarkBot47",
+        "BenchmarkBot48",
+        "BenchmarkBot49",
+        "BenchmarkBot50",
+        "BenchmarkBot51",
+        "BenchmarkBot52",
+        "BenchmarkBot53",
+        "BenchmarkBot54",
+        "BenchmarkBot55",
+        "BenchmarkBot56",
+        "BenchmarkBot57",
+        "BenchmarkBot58",
+        "BenchmarkBot59",
+        "BenchmarkBot60",
+        "BenchmarkBot61",
+        "BenchmarkBot62",
+        "BenchmarkBot63",
+        "BenchmarkBot64",
+        "BenchmarkBot65",
+        "BenchmarkBot66",
+        "BenchmarkBot67",
+        "BenchmarkBot68",
+        "BenchmarkBot69",
+        "BenchmarkBot70",
+        "BenchmarkBot71",
+        "BenchmarkBot72",
+        "BenchmarkBot73",
+        "BenchmarkBot74",
+        "BenchmarkBot75",
+        "BenchmarkBot76",
+        "BenchmarkBot77",
+        "BenchmarkBot78",
+        "BenchmarkBot79",
+        "BenchmarkBot80",
+        "BenchmarkBot81",
+        "BenchmarkBot82",
+        "BenchmarkBot83",
+        "BenchmarkBot84",
+        "BenchmarkBot85",
+        "BenchmarkBot86",
+        "BenchmarkBot87",
+        "BenchmarkBot88",
+        "BenchmarkBot89",
+        "BenchmarkBot90",
+        "BenchmarkBot91",
+        "BenchmarkBot92",
+        "BenchmarkBot93",
+        "BenchmarkBot94",
+        "BenchmarkBot95",
+        "BenchmarkBot96",
+        "BenchmarkBot97",
+        "BenchmarkBot98",
+        "BenchmarkBot99",
+        "BenchmarkBot100"
+    ]
+}

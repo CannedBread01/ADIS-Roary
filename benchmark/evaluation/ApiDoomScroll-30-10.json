@@ -1,0 +1,166 @@
+{
+    "metrics": {
+        "http_req_connecting": {
+            "avg": 2.396999761904762,
+            "min": 0,
+            "med": 0,
+            "max": 34.2727,
+            "p(90)": 0,
+            "p(95)": 30.87936499999999
+        },
+        "http_req_tls_handshaking": {
+            "max": 222.6584,
+            "p(90)": 0,
+            "p(95)": 83.64767999999982,
+            "avg": 7.147447380952382,
+            "min": 0,
+            "med": 0
+        },
+        "http_req_sending": {
+            "min": 0,
+            "med": 0,
+            "max": 2.6277,
+            "p(90)": 0.69384,
+            "p(95)": 0.8403449999999993,
+            "avg": 0.317197857142857
+        },
+        "checks": {
+            "passes": 300,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_failed": {
+            "fails": 420,
+            "passes": 0,
+            "value": 0
+        },
+        "iteration_duration": {
+            "avg": 1481.34652,
+            "min": 1332.7286,
+            "med": 1449.1834,
+            "max": 1638.0097,
+            "p(90)": 1550.80982,
+            "p(95)": 1619.8298349999998
+        },
+        "http_reqs": {
+            "count": 420,
+            "rate": 32.85958933180573
+        },
+        "http_req_duration": {
+            "med": 83.40355,
+            "max": 571.7123,
+            "p(90)": 200.75594,
+            "p(95)": 376.26461499999994,
+            "avg": 121.95976690476195,
+            "min": 31.8299
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 376.26461499999994,
+            "avg": 121.95976690476195,
+            "min": 31.8299,
+            "med": 83.40355,
+            "max": 571.7123,
+            "p(90)": 200.75594
+        },
+        "http_req_receiving": {
+            "p(90)": 1.988870000000001,
+            "p(95)": 2.7977,
+            "avg": 0.9774116666666669,
+            "min": 0,
+            "med": 0,
+            "max": 54.6494
+        },
+        "iterations": {
+            "count": 30,
+            "rate": 2.347113523700409
+        },
+        "http_req_blocked": {
+            "p(90)": 0,
+            "p(95)": 114.21808499999976,
+            "avg": 9.657313333333331,
+            "min": 0,
+            "med": 0,
+            "max": 279.9775
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 30
+        },
+        "data_received": {
+            "count": 1002542,
+            "rate": 78435.99620925519
+        },
+        "http_req_waiting": {
+            "med": 82.83359999999999,
+            "max": 571.7123,
+            "p(90)": 200.12258000000003,
+            "p(95)": 374.9585899999999,
+            "avg": 120.66515738095246,
+            "min": 30.9359
+        },
+        "vus_max": {
+            "value": 30,
+            "min": 30,
+            "max": 30
+        },
+        "data_sent": {
+            "count": 92136,
+            "rate": 7208.455053988697
+        }
+    },
+    "setup_data": [
+        "BenchmarkBot1",
+        "BenchmarkBot2",
+        "BenchmarkBot3",
+        "BenchmarkBot4",
+        "BenchmarkBot5",
+        "BenchmarkBot6",
+        "BenchmarkBot7",
+        "BenchmarkBot8",
+        "BenchmarkBot9",
+        "BenchmarkBot10",
+        "BenchmarkBot11",
+        "BenchmarkBot12",
+        "BenchmarkBot13",
+        "BenchmarkBot14",
+        "BenchmarkBot15",
+        "BenchmarkBot16",
+        "BenchmarkBot17",
+        "BenchmarkBot18",
+        "BenchmarkBot19",
+        "BenchmarkBot20",
+        "BenchmarkBot21",
+        "BenchmarkBot22",
+        "BenchmarkBot23",
+        "BenchmarkBot24",
+        "BenchmarkBot25",
+        "BenchmarkBot26",
+        "BenchmarkBot27",
+        "BenchmarkBot28",
+        "BenchmarkBot29",
+        "BenchmarkBot30"
+    ],
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "GET /api/posts returns 200": {
+                "passes": 291,
+                "fails": 0,
+                "name": "GET /api/posts returns 200",
+                "path": "::GET /api/posts returns 200",
+                "id": "d9c7cb7647a21140823f898d763a4b5e"
+            },
+            "POST /api/posts returns 201": {
+                "name": "POST /api/posts returns 201",
+                "path": "::POST /api/posts returns 201",
+                "id": "3a395981585ad6456a9fec8dae258abc",
+                "passes": 9,
+                "fails": 0
+            }
+        }
+    }
+}
