@@ -30,14 +30,14 @@ const socialMediaPosts = [
 //export const options = {noCookiesReset: true, /* retain the session */};
 
 export function requestRoars() {
-    const res = http.get(`${BASE}/roars`);
-    return res;
+    return http.get(`${BASE}/api/posts`);
 }
 
 export function postRandomRoar() {
     const randomPost = socialMediaPosts[Math.floor(Math.random() * socialMediaPosts.length)];
-    const res = http.post(`${BASE}/postRoar`, {message: randomPost});
-    return res;
+    return http.post(`${BASE}/api/posts`, JSON.stringify({content: randomPost}), {
+        headers: {'Content-Type': 'application/json'}
+    });
 }
 
 export function createNewUser(username) {
