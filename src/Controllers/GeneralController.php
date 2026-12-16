@@ -10,7 +10,9 @@ class GeneralController{
                 exit;
             }
         // handle home page
-        $posts = Roar::getAllRoars();
+	
+	// removed for c)
+        //$posts = Roar::getAllRoars();
         require __DIR__ . '/../Views/homepage.php';
     }
 

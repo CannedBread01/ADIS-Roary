@@ -39,10 +39,10 @@ export default function (data) {
     for (let i = 1; i <= ACTION_COUNT_PER_USER; i++) {
         if (Math.random() < DOOM_SCROLL_RATIO) {
             const res = requestRoars()
-            check(res, {'POST request returns 200 OK': (r) => r.status === 200});
+            check(res, {'GET /api/posts returns 200': (r) => r.status === 200});
         } else {
             const res = postRandomRoar()
-            check(res, {'POST request returns 200 OK': (r) => r.status === 200});
+            check(res, {'POST /api/posts returns 201': (r) => r.status === 201});
         }
     }
 

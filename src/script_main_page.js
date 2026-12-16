@@ -21,11 +21,44 @@ function createRandomDecorString(length){
     return decorString;
 }
 
-function decorateMessages(){
-    document.querySelectorAll("#roar_container .message-decor").forEach(decorStripe => {
-        decorStripe.textContent = createRandomDecorString(4);
-    });
-    roar_container.scrollTop = roar_container.scrollHeight;
+function createRoarElement(roar){
+    const panel = document.createElement("div");
+    panel.className = "flex-container panel";
+
+    const textWrapper = document.createElement("div");
+
+    const username = document.createElement("p");
+    username.className = "username";
+    username.textContent = roar.username + (roar.own ? " (You)" : "");
+
+    const content = document.createElement("p");
+    content.style.whiteSpace = "pre-wrap";
+    content.textContent = roar.roar_content;
+
+    const decor = document.createElement("div");
+    decor.className = "vertical message-decor";
+    decor.textContent = createRandomDecorString(4);
+
+    textWrapper.append(username, content);
+    panel.append(textWrapper, decor);
+    return panel;
+}
+
+async function loadRoars(){
+    try {
+        const response = await fetch("/api/posts", {credentials: "same-origin"});
+        if (response.status === 401) {
+            window.location.href = "/login.php";
+            return;
+        }
+        const roars = await response.json();
+        const fragment = document.createDocumentFragment();
+        roars.forEach(roar => fragment.append(createRoarElement(roar)));
+        roar_container.replaceChildren(fragment);
+        roar_container.scrollTop = roar_container.scrollHeight;
+    } catch (err) {
+        setStatusBar(false, "::NETWORK-ERROR::");
+    }
 }
 
 function isMessageValid(){
@@ -45,24 +78,25 @@ async function submitMessage(e){
     }
 
     try {
-        const response = await fetch(message_form.action, {
+        const response = await fetch("/api/posts", {
             method: "POST",
-            body: new FormData(message_form),
+	    headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({content: message_input.value}), 
             credentials: "same-origin"
         });
 
-        if (response.redirected) {
-            window.location.href = response.url;
+	if (response.status === 401) {
+            window.location.href = "/login.php";
             return;
         }
 
-        const data = await response.json();
-
-        if (response.ok && data.success) {
-            window.location.reload();
+        if (response.status === 201) {
+            message_input.value = "";
+            await loadRoars();
             return;
         }
 
+	const data = await response.json();
         setStatusBar(false, data.error || "::BROADCAST-FAILED::");
     } catch (err) {
         console.log(err);
@@ -75,4 +109,4 @@ if(message_form != null) {
     message_form.addEventListener("submit", submitMessage);
 }
 
-decorateMessages();
+loadRoars();
