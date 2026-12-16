@@ -95,10 +95,10 @@ Only the runs with 100+ VUs are directly comparable, the previous DoomScroll run
 ## Findings
 
 **Frontend:**
-- Initial render times stayed the same without sw and improved with the sw 
-- Reason: the HTML shell is now smaller and the JSON request to `/api/posts` is fast
-- However the Cumulative Layout Shift got much worse
-- Reason: the feed container is empty at first and only gets filled by JavaScript after the fetch, which pushes the rest of the page down
+- Initial render times stayed the same without sw (FCP, LCP and Speed Index 0.6s  each) and improved with the sw (FCP 0.5s->0.2s, LCP 0.5s -> 0.3s, Speed Index 0.5s -> 0.3s)
+- the reason is probably that the HTML shell is now smaller and the JSON request to `/api/posts` is quite fast
+- However the Cumulative Layout Shift got much worse (0.001->0.631 with sw, 0.004->0.631 without)
+- we suspect the reason for that is that the feed container is empty at first and only gets filled by JavaScript after the fetch, which pushes the rest of the page down
 
 **Backend:**
 - The REST API performs better than before. The Response times were lower (e.g. 300 VUs DoomScroll avg 2128->1079ms and LiveTicker avg 8230->4349 ms) 
