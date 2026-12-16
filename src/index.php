@@ -22,6 +22,12 @@ $request = ['path' => parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), 'method'
 
 error_log("Request: " . json_encode($request));
 
+if ($request['path'] === '/api/posts') {
+    require __DIR__ . '/Controllers/ApiController.php';
+    ApiController::posts($request['method']);
+    exit;
+}
+
 switch($request){
     case ['path' => '/', 'method' => 'GET']:
         require __DIR__ . '/Controllers/GeneralController.php';

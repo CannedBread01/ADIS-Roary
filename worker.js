@@ -6,7 +6,7 @@
 // - The trade-off is that an update only shows up on the second load.
 //
 
-const CACHE_NAME = "roary-static-v1";
+const CACHE_NAME = "roary-static-v2";
 const OFFLINE_URL = "/offline.html";
 const STATIC_ASSETS = [
     OFFLINE_URL,
@@ -45,6 +45,8 @@ self.addEventListener("fetch", event => {
     const url = new URL(request.url);
 
     if (request.method !== "GET" || url.origin !== self.location.origin) return;
+    
+    if (url.pathname.startsWith("/api/")) return;
 
     if (request.mode === "navigate") {
         event.respondWith(fetch(request).catch(() => caches.match(OFFLINE_URL)));

@@ -23,23 +23,13 @@
         <?php require 'Components/header.php'; ?>
 
         <div class="main-content">
-            <div class="message-container" id="roar_container">
-                <?php foreach ($posts as $roar): ?>
-                <div class="flex-container panel">
-                    <div>
-                        <p class="username"><?= e($roar['username']) ?><?= (isset($_SESSION['username']) && $roar['username'] === $_SESSION['username']) ? ' (You)' : '' ?></p>
-                        <p><?= nl2br(e($roar['roar_content'])) ?></p>
-                    </div>
-                    <div class="vertical message-decor"></div>
-                </div>
-                <?php endforeach; ?>
-            </div>
+            <div class="message-container" id="roar_container"></div>
             <br>
 		<?php if(isset($_SESSION['username'])): ?>
             <div class="form-container flex-container"> <!-- form container -->
                 <span class="vertical status-bar-normal" id="status_bar">::BROADCAST-READY::</span>
 
-                <form id="message_form" action="/postRoar" method="post">
+                <form id="message_form" action="/api/posts" method="post">
                     <div class="border-panel flex-container input-wrapper">
                         <label for="message">[MESSAGE]</label>
                         <textarea rows="3" name="message" id="message" required maxlength="280"></textarea>
